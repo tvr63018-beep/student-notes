@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Viewing notes...
+=======
+Note 1: Learn Git
+>>>>>>> feature-add-notes
